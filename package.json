@@ -1,0 +1,14 @@
+{
+  "name": "portfoliopraveen",
+  "version": "1.0.0",
+  "description": "Praveenkumar M - Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

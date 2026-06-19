@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praveenkumar M | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-brand">PM</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#resume">Resume</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-photo-wrapper">
+        <img src="image/photopraveen.png" alt="Praveenkumar M" class="hero-photo" id="heroPhoto" />
+        <label for="photoUpload" class="photo-upload-btn" title="Change photo"><i class="fas fa-camera"></i></label>
+        <input type="file" id="photoUpload" accept="image/*" hidden />
+      </div>
+      <h1 class="hero-name">Praveenkumar M</h1>
+      <p class="hero-tagline">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-intro">Passionate Information Technology student at Sri Eshwar College of Engineering with a strong interest in software development, full-stack web development, artificial intelligence, and problem-solving.</p>
+    </div>
+    <div id="particles"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <p>I am a results-driven <strong>Information Technology</strong> student at <strong>Sri Eshwar College of Engineering</strong>, specializing in Software Development, Full-Stack Web Development, and Artificial Intelligence. With a strong foundation in Data Structures, Algorithms, and Object-Oriented Programming, I excel at analytical problem-solving and building scalable digital solutions.</p>
+        <br/>
+        <p>My career goal is to leverage cutting-edge technologies to design and implement impactful software systems that address real-world challenges, while continuously growing as a software engineer. I am actively looking for opportunities to apply my technical skills in real-world environments.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">3+</span><span>Projects</span></div>
+          <div class="stat"><span class="stat-num">7.5</span><span>CGPA</span></div>
+          <div class="stat"><span class="stat-num">2+</span><span>Years Coding</span></div>
+        </div>
+      </div>
+      <div class="about-cards fade-in">
+        <div class="info-card"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><p>Manoorpalayam, Tiruppur, Tamil Nadu</p></div></div>
+        <div class="info-card"><i class="fas fa-university"></i><div><strong>College</strong><p>Sri Eshwar College of Engineering</p></div></div>
+        <div class="info-card"><i class="fas fa-graduation-cap"></i><div><strong>Degree</strong><p>B.Tech – Information Technology</p></div></div>
+        <div class="info-card"><i class="fas fa-envelope"></i><div><strong>Email</strong><p>praveenkumar.m2024it@gmail.com</p></div></div>
+        <div class="info-card"><i class="fas fa-phone"></i><div><strong>Phone</strong><p>+91 7538841055</p></div></div>
+        <div class="info-card"><i class="fas fa-briefcase"></i><div><strong>Status</strong><p>Open to Internships &amp; Opportunities</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-header">
+            <h3>Bachelor of Technology – Information Technology</h3>
+            <span class="edu-badge current">Current</span>
+          </div>
+          <p class="card-sub">Sri Eshwar College of Engineering</p>
+          <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu</p>
+          <p><i class="fas fa-calendar"></i> 2024 – 2028 &nbsp;|&nbsp; 3rd Year</p>
+          <p><i class="fas fa-star"></i> CGPA: <strong>7.5</strong></p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-school"></i></div>
+          <h3>Higher Secondary Education (Class XII)</h3>
+          <p class="card-sub">R.G. Matric Higher Secondary School</p>
+          <p><i class="fas fa-map-marker-alt"></i> Manoorpalayam, Tiruppur, Tamil Nadu</p>
+          <p><i class="fas fa-calendar"></i> Completed: 2024</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-book"></i></div>
+          <h3>Secondary Education (Class X)</h3>
+          <p class="card-sub">R.G. Matric Higher Secondary School</p>
+          <p><i class="fas fa-map-marker-alt"></i> Manoorpalayam, Tiruppur, Tamil Nadu</p>
+          <p><i class="fas fa-calendar"></i> Completed: 2022</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-section-new">
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-code"></i> Programming Languages</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item">Java</span>
+          <span class="skill-badge-item">JavaScript</span>
+          <span class="skill-badge-item">SQL</span>
+          <span class="skill-badge-item">C++</span>
+        </div>
+      </div>
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-laptop-code"></i> Frontend Technologies</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item">HTML5</span>
+          <span class="skill-badge-item">CSS3</span>
+          <span class="skill-badge-item">React.js</span>
+        </div>
+      </div>
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-server"></i> Backend Technologies</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item">Node.js</span>
+          <span class="skill-badge-item">Express.js</span>
+        </div>
+      </div>
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-database"></i> Databases</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item">MongoDB</span>
+          <span class="skill-badge-item">MySQL</span>
+          <span class="skill-badge-item">Firebase</span>
+        </div>
+      </div>
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-tools"></i> Cloud &amp; Tools</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="skill-badge-item"><i class="fab fa-github"></i> GitHub</span>
+          <span class="skill-badge-item">REST APIs</span>
+          <span class="skill-badge-item">VS Code</span>
+          <span class="skill-badge-item">IntelliJ</span>
+        </div>
+      </div>
+      <div class="skill-category-new fade-in">
+        <h3><i class="fas fa-brain"></i> Core CS Concepts</h3>
+        <div class="skill-badges-new">
+          <span class="skill-badge-item">Data Structures &amp; Algorithms</span>
+          <span class="skill-badge-item">Object-Oriented Programming</span>
+          <span class="skill-badge-item">Problem Solving</span>
+          <span class="skill-badge-item">Software Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards-grid">
+
+      <div class="card project-card fade-in">
+        <div class="project-card-top">
+          <div class="card-icon"><i class="fas fa-seedling"></i></div>
+          <span class="project-status ongoing">Ongoing</span>
+        </div>
+        <h3>AgroTech14</h3>
+        <p>An organic food recommendation platform developed using React for the frontend and Node.js with Express for the backend.</p>
+        <div class="project-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+        <div class="project-card-bottom">
+          <a href="https://github.com/Praveenkumar22062007" target="_blank" class="project-git-link"><i class="fab fa-github"></i> View GitHub</a>
+        </div>
+      </div>
+
+      <div class="card project-card fade-in">
+        <div class="project-card-top">
+          <div class="card-icon"><i class="fas fa-robot"></i></div>
+          <span class="project-status completed">Completed</span>
+        </div>
+        <h3>Agentic Loan AI</h3>
+        <p>An AI-powered Loan Approval System featuring GPT chatbot integration and voice-based applicant support.</p>
+        <div class="project-tags"><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>AI</span></div>
+        <div class="project-card-bottom">
+          <a href="https://github.com/Praveenkumar22062007" target="_blank" class="project-git-link"><i class="fab fa-github"></i> View GitHub</a>
+        </div>
+      </div>
+
+      <div class="card project-card fade-in">
+        <div class="project-card-top">
+          <div class="card-icon"><i class="fas fa-plane"></i></div>
+          <span class="project-status completed">Completed</span>
+        </div>
+        <h3>Aerosync</h3>
+        <p>A full-stack supply chain management platform designed for aircraft parts logistics and automated inventory tracking.</p>
+        <div class="project-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+        <div class="project-card-bottom">
+          <a href="https://github.com/Praveenkumar22062007" target="_blank" class="project-git-link"><i class="fab fa-github"></i> View GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cards-grid" id="certGallery">
+      <div class="card cert-card fade-in" data-title="Python for Everyone" data-org="Udemy" data-date="Sep 2025" data-img="Python.jpg">
+        <div class="cert-img-wrapper">
+          <img src="Python.jpg" alt="Python for Everyone Certificate" />
+        </div>
+        <h3>Python for Everyone</h3>
+        <p class="card-sub">Udemy</p>
+        <p class="cert-date"><i class="fas fa-calendar-alt"></i> Sep 2025</p>
+      </div>
+      <div class="card cert-card fade-in" data-title="Web Development Bootcamp" data-org="Coursera" data-date="Mar 2024" data-img="image/Html,css.jpg">
+        <div class="cert-img-wrapper">
+          <img src="image/Html,css.jpg" alt="Web Development Bootcamp" />
+        </div>
+        <h3>Web Development Bootcamp</h3>
+        <p class="card-sub">Coursera</p>
+        <p class="cert-date"><i class="fas fa-calendar-alt"></i> Mar 2024</p>
+      </div>
+      <div class="card cert-card fade-in" data-title="Data Structures & Algorithms" data-org="GeeksforGeeks" data-date="Jun 2024" data-img="image/datastructure.jpg">
+        <div class="cert-img-wrapper">
+          <img src="image/datastructure.jpg" alt="Data Structures &amp; Algorithms" />
+        </div>
+        <h3>Data Structures &amp; Algorithms</h3>
+        <p class="card-sub">GeeksforGeeks</p>
+        <p class="cert-date"><i class="fas fa-calendar-alt"></i> Jun 2024</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden">
+    <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxOrg" class="card-sub"></p>
+        <p id="lightboxDate" class="cert-date"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section section-alt">
+    <h2 class="section-title">Achievements</h2>
+    <div class="achieve-list">
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon gold"><i class="fas fa-trophy"></i></div>
+        <div class="achieve-body">
+          <h4>🥈 2nd Prize – Paper Presentation</h4>
+          <p>Secured 2nd Prize in Paper Presentation at <strong>KPR College of Arts Science and Research</strong> during <strong>FIESTAA'26</strong>.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon blue"><i class="fas fa-robot"></i></div>
+        <div class="achieve-body">
+          <h4>Gen AI &amp; IoT Hackathons</h4>
+          <p>Participated in <strong>Gen AI</strong> and <strong>IoT Hackathons</strong>, exploring cutting-edge technologies and building innovative solutions.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon purple"><i class="fas fa-paint-brush"></i></div>
+        <div class="achieve-body">
+          <h4>Adobe India Hackathon</h4>
+          <p>Participated in the <strong>Adobe India Hackathon</strong>, demonstrating problem-solving and innovative solution development.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon cyan"><i class="fas fa-network-wired"></i></div>
+        <div class="achieve-body">
+          <h4>DNS HackElite'26 Hackathon</h4>
+          <p>Participated in <strong>DNS HackElite'26</strong>, collaborating on technical problem-solving and rapid prototyping.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon green"><i class="fas fa-lightbulb"></i></div>
+        <div class="achieve-body">
+          <h4>Creatathon &amp; Freshathon</h4>
+          <p>Participated in <strong>Creatathon</strong> and <strong>Freshathon</strong> events, showcasing creativity and innovation skills.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon orange"><i class="fas fa-running"></i></div>
+        <div class="achieve-body">
+          <h4>Smart Motion Hackathon 2.0 – Grand Finals</h4>
+          <p>Represented the team in the <strong>Smart Motion Hackathon 2.0 Grand Finals</strong> organized by Chennai Institute of Technology.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon blue"><i class="fas fa-code-branch"></i></div>
+        <div class="achieve-body">
+          <h4>Open Source &amp; Coding Practice</h4>
+          <p>Active open-source contributor on <strong>GitHub</strong> with multiple repositories. Consistently improving DSA skills on <strong>LeetCode &amp; GeeksforGeeks</strong>.</p>
+        </div>
+      </div>
+      <div class="achieve-item fade-in">
+        <div class="achieve-icon gold"><i class="fas fa-star"></i></div>
+        <div class="achieve-body">
+          <h4>Academic Excellence</h4>
+          <p>Maintaining <strong>7.5 CGPA</strong> while actively building industry-level full-stack and AI-powered projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <h2 class="section-title">Resume</h2>
+    <div class="resume-container">
+      <div class="resume-header-card fade-in">
+        <div class="resume-preview-info">
+          <i class="fas fa-file-pdf resume-icon"></i>
+          <div>
+            <h3 id="resumeName">Praveenkumar M — Resume</h3>
+            <p>B.Tech IT Student | Full-Stack Developer | Software Engineer</p>
+          </div>
+        </div>
+        <a href="image/resume.pdf" id="resumeDownload" class="btn btn-primary" download><i class="fas fa-download"></i> Download PDF Resume</a>
+      </div>
+
+      <div class="resume-grid fade-in">
+        <!-- Education Card -->
+        <div class="card resume-card">
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Education</h3>
+          <div class="resume-entry">
+            <h4>B.Tech in Information Technology</h4>
+            <p class="resume-place">Sri Eshwar College of Engineering | 2024 – 2028</p>
+            <p class="resume-detail">CGPA: 7.50 (current)</p>
+          </div>
+          <div class="resume-entry">
+            <h4>Higher Secondary (Class XII)</h4>
+            <p class="resume-place">R.G. Matric Higher Secondary School | Completed 2024</p>
+          </div>
+        </div>
+
+        <!-- Coding Profiles Card -->
+        <div class="card resume-card">
+          <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Coding Profiles</h3>
+          <ul class="profile-list">
+            <li><strong>LeetCode:</strong> Solved 100+ Problems | Max Streak: 4</li>
+            <li><strong>Skillrack:</strong> Solved 1120+ Problems in Programming</li>
+            <li><strong>HackerRank:</strong> Problem Solving (Basic Certified) | C (2 Star)</li>
+          </ul>
+        </div>
+
+        <!-- Key Projects Card -->
+        <div class="card resume-card">
+          <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+          <h3>Key Projects</h3>
+          <div class="resume-entry">
+            <h4>AgroTech14</h4>
+            <p class="resume-detail">React, Node.js, Express, MongoDB platform for organic food recommendations.</p>
+          </div>
+          <div class="resume-entry">
+            <h4>Agentic Loan AI</h4>
+            <p class="resume-detail">AI-powered Loan Approval System with GPT chatbot & voice support.</p>
+          </div>
+          <div class="resume-entry">
+            <h4>Aerosync</h4>
+            <p class="resume-detail">Supply chain part logistics tracker with real-time stock monitoring.</p>
+          </div>
+        </div>
+
+        <!-- Achievements Card -->
+        <div class="card resume-card">
+          <div class="card-icon"><i class="fas fa-star"></i></div>
+          <h3>Achievements</h3>
+          <ul class="achieve-bullets">
+            <li>🥈 2nd Prize in Paper Presentation at FIESTAA'26</li>
+            <li>🚀 Adobe India Hackathon & DNS HackElite'26 Participant</li>
+            <li>🏆 Smart Motion Hackathon 2.0 Grand Finalist</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">PM</div>
+      <p>© 2026 Praveenkumar M. All Rights Reserved.</p>
+      <div class="social-links footer-socials">
+        <a href="https://github.com/Praveenkumar22062007" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://leetcode.com/" target="_blank" title="LeetCode"><i class="fas fa-code"></i></a>
+        <a href="https://www.geeksforgeeks.org/" target="_blank" title="GeeksforGeeks"><i class="fas fa-leaf"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
